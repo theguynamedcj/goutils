@@ -1,7 +1,7 @@
 ## Project Description ![goutils logo](goutilslogo2.png)
 A simple go program that has many function
 
-__ You need to install [golang](https://go.dev/) and [git](https://git-scm.com/) before running __
+__You need to install [golang](https://go.dev/) and [git](https://git-scm.com/) before running__
 
 ## To run simply type in your terminal:
 ```sh 
