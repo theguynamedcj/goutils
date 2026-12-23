@@ -1,6 +1,8 @@
 ## Project Description ![goutils logo](goutilslogo2.png)
 A simple go program that has many function
 
+## You need to install [golang](https://go.dev/) and [git](https://git-scm.com/) before running
+
 ## To run simply type in your terminal:
 ```sh 
 go install github.com/theguynamedcj/goutils@latest
@@ -11,12 +13,13 @@ sudo mv ~/go/bin/goutils /usr/local/bin/
 goutils
 ```
 
-or 
+or (for none unix systems) 
 ```sh
 git clone https://github.com/theguynamedcj/goutils
 cd goutils
 ./goutils
 ```
+
 
 ## Functions include :
 - A random number generator : Randomly generates a number of your desired maximum.
