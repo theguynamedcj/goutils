@@ -1,7 +1,7 @@
 ## Project Description ![goutils logo](goutilslogo2.png)
 A simple go program that has many function
 
-## You need to install [golang](https://go.dev/) and [git](https://git-scm.com/) before running
+__ You need to install [golang](https://go.dev/) and [git](https://git-scm.com/) before running __
 
 ## To run simply type in your terminal:
 ```sh 
@@ -13,7 +13,7 @@ sudo mv ~/go/bin/goutils /usr/local/bin/
 goutils
 ```
 
-or (for none unix systems) 
+or (for non-unix systems) 
 ```sh
 git clone https://github.com/theguynamedcj/goutils
 cd goutils
